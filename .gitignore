@@ -58,3 +58,10 @@ db.sqlite3-journal
 # Build outputs
 build/
 dist/
+
+# Large media files
+*.mp4
+*.avi
+*.mov
+*.wmv
+*.flv

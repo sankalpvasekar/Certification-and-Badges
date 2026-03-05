@@ -1,76 +1,103 @@
-# Portfolio Viewer
+# 🏆 Certification and Badges Portfolio
 
-A modern portfolio application for displaying certificates and projects with admin management capabilities.
+A modern full-stack portfolio application for displaying certificates, badges, and projects with admin management capabilities.
 
-## Features
+---
 
-### 🌐 **Public Viewing (No Login Required)**
+## � YouTube Demo
+(Add YouTube video link here)
 
-- **Certificates Page**: View all certificates with images and descriptions
-- **Projects Page**: View all projects with videos, descriptions, and tech stacks
-- **Responsive Design**: Works on all devices
-- **Modern UI**: Dark theme with beautiful gradients
+---
 
-### 👨‍💼 **Admin Management (Login Required)**
+## 🚀 Tech Stack
 
-- **Upload Certificates**: Add new certificates with title, description, and image
-- **Upload Projects**: Add new projects with title, overview, tech stack, and video
-- **Edit Content**: Modify existing certificates and projects
-- **Delete Content**: Remove certificates and projects
-- **Secure Access**: Admin-only access with authentication
+- **Backend**: Django, Django REST Framework, MongoDB (Djongo)
+- **Frontend**: React, React Router, Axios
+- **Authentication**: JWT tokens for admin access
+- **Database**: MongoDB with Djongo ORM
+- **File Storage**: Local file storage for images and videos
+- **UI**: Modern dark theme with beautiful gradients
 
-## How to Use
+---
 
-### **For Visitors (Public Access)**
+## � Project Structure
 
-1. Visit the website
-2. Navigate between Certificates and Projects pages
-3. View content without any login required
+```
+├── backend/
+│   ├── api/                    # Django REST API
+│   │   ├── models.py          # Data models
+│   │   ├── serializers.py     # API serializers
+│   │   ├── views.py           # API views
+│   │   └── urls.py            # API URLs
+│   ├── portfolio_backend/     # Django settings
+│   ├── media/                 # Media files (certificates, badges, photos)
+│   ├── manage.py              # Django management
+│   └── requirements.txt       # Python dependencies
+├── frontend/
+│   ├── public/                # Static assets
+│   ├── src/
+│   │   ├── components/        # React components
+│   │   ├── pages/             # Page components
+│   │   └── services/          # API services
+│   └── package.json           # Node.js dependencies
+└── README.md                  # Project documentation
+```
 
-### **For Admin (Content Management)**
+**Key Files:**
+- `backend/manage.py` — Django entry point
+- `backend/api/views.py` — Main API endpoints
+- `frontend/src/App.js` — React main component
+- `frontend/src/pages/` — Page components (Certificates, Badges, Projects, Admin)
 
-1. Go to: `http://localhost:3000/secret-admin-access/`
-2. Login with:
-   - **Username**: `admin`
-   - **Password**: `admin123`
-3. Upload and manage your portfolio content
+---
 
-## Routes
+## ▶️ How to Run
 
-- `/` - Home page (Certificates)
-- `/certificates` - Certificates page
-- `/projects` - Projects page
-- `/secret-admin-access/` - Admin login
-- `/admin-dashboard/` - Admin dashboard
+1. **Download or clone the repository**
 
-## Setup Instructions
+```bash
+git clone https://github.com/sankalpvasekar/Certification-and-Badges.git
+```
 
-### **Backend Setup**
+2. **Navigate to project directory**
+
+```bash
+cd "Certi and project viewer"
+```
+
+3. **Backend Setup**
 
 ```bash
 cd backend
+python -m venv venv
 .\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 python manage.py runserver
 ```
 
-### **Frontend Setup**
+4. **Frontend Setup** (in separate terminal)
 
 ```bash
 cd frontend
-npm run dev
+npm install
+npm start
 ```
 
-## Admin Credentials
+---
 
-- **Username**: `admin`
-- **Password**: `admin123`
+## 🌐 Local Server
 
-## Technology Stack
+Backend runs on: http://localhost:8000  
+Frontend runs on: http://localhost:3000
 
-- **Backend**: Django, Django REST Framework, MongoDB (Djongo)
-- **Frontend**: React, React Router
-- **Authentication**: JWT tokens for admin access
-- **File Storage**: Local file storage for images and videos
+**Admin Access:**
+- URL: `http://localhost:3000/secret-admin-access/`
+- Username: `admin`
+- Password: `admin123`
 
-The application provides a clean separation between public viewing and admin management, ensuring your portfolio content is easily accessible to visitors while maintaining secure admin controls.
+---
+
+## 📹 Demo Video
+
+(Leave this section empty for future YouTube upload)
 

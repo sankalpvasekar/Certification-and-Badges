@@ -65,3 +65,7 @@ dist/
 *.mov
 *.wmv
 *.flv
+
+# Cache
+.cache/
+*.cache

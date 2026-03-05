@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="850" viewBox="0 0 1100 850" preserveAspectRatio="none">
+  <!-- Black background hides everything by default -->
+  <rect x="0" y="0" width="1100" height="850" fill="black"/>
+  <!-- White inner opening reveals certificate area. Adjust insets if needed -->
+  <!-- Current opening inset: 28 on all sides, tweak to align perfectly with your frame SVG -->
+  <rect x="28" y="28" width="1044" height="794" rx="2" ry="2" fill="white"/>
+</svg>

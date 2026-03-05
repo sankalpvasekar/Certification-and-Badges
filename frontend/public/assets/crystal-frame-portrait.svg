@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1600" viewBox="0 0 1200 1600">
+  <defs>
+    <mask id="cutoutP">
+      <rect x="0" y="0" width="1200" height="1600" fill="white"/>
+      <rect x="120" y="160" width="960" height="1280" rx="28" ry="28" fill="black"/>
+    </mask>
+    <linearGradient id="pHL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#5fb6ff"/>
+      <stop offset="100%" stop-color="#1a82ea"/>
+    </linearGradient>
+    <linearGradient id="pMID" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0A74DA"/>
+      <stop offset="100%" stop-color="#0d57a6"/>
+    </linearGradient>
+    <linearGradient id="pSH" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a427f"/>
+      <stop offset="100%" stop-color="#083a74"/>
+    </linearGradient>
+    <radialGradient id="pRim" cx="50%" cy="50%" r="0.8">
+      <stop offset="80%" stop-color="#ffffff" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g mask="url(#cutoutP)">
+    <rect x="0" y="0" width="1200" height="1600" fill="#0d57a6"/>
+
+    <!-- Top facets -->
+    <polygon points="0,0 1200,0 1080,160 120,160" fill="url(#pMID)"/>
+    <polygon points="120,160 600,160 540,240 180,240" fill="url(#pHL)"/>
+    <polygon points="600,160 1080,160 1020,240 660,240" fill="url(#pSH)"/>
+
+    <!-- Bottom facets -->
+    <polygon points="120,1440 1080,1440 1200,1600 0,1600" fill="url(#pMID)"/>
+    <polygon points="180,1360 540,1360 600,1440 120,1440" fill="url(#pSH)"/>
+    <polygon points="660,1360 1020,1360 1080,1440 600,1440" fill="url(#pHL)"/>
+
+    <!-- Left facets -->
+    <polygon points="0,0 120,160 120,1440 0,1600" fill="url(#pMID)"/>
+    <polygon points="120,160 200,240 200,1360 120,1440" fill="url(#pSH)"/>
+    <polygon points="120,720 200,800 200,880 120,960" fill="url(#pHL)"/>
+
+    <!-- Right facets -->
+    <polygon points="1080,160 1200,0 1200,1600 1080,1440" fill="url(#pMID)"/>
+    <polygon points="1000,240 1080,160 1080,1440 1000,1360" fill="url(#pSH)"/>
+    <polygon points="1000,800 1080,720 1080,960 1000,880" fill="url(#pHL)"/>
+
+    <!-- Corner shards -->
+    <polygon points="120,160 360,160 200,240" fill="url(#pSH)"/>
+    <polygon points="200,240 400,240 280,320" fill="url(#pMID)"/>
+    <polygon points="280,320 460,260 380,360" fill="url(#pHL)"/>
+
+    <polygon points="1000,1360 1120,1440 1080,1440" fill="url(#pSH)"/>
+    <polygon points="920,1340 1080,1440 1000,1440" fill="url(#pMID)"/>
+    <polygon points="900,1280 1000,1360 940,1360" fill="url(#pHL)"/>
+
+    <!-- Inner rim glow -->
+    <rect x="120" y="160" width="960" height="1280" rx="28" ry="28" fill="url(#pRim)" opacity="0.35"/>
+  </g>
+
+  <!-- Gold inner keyline -->
+  <rect x="120" y="160" width="960" height="1280" rx="26" ry="26" fill="none" stroke="#f0c545" stroke-width="3"/>
+</svg>

@@ -1,0 +1,7 @@
+cd "C:\PROJECTs\Certi and project viewer\backend" && .\venv\Scripts\Activate.ps1 && python manage.py runserver
+
+cd "C:\PROJECTs\Certi and project viewer\frontend" && npm run dev
+
+http://localhost:3000/admin-dashboard/
+sankalp
+sankalp@123

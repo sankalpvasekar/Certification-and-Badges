@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="850" viewBox="0 0 1100 850" preserveAspectRatio="none">
+  <!-- Black background hides everything by default -->
+  <rect x="0" y="0" width="1100" height="850" fill="black"/>
+  <!-- Opening expanded vertically; L/R unchanged -->
+  <rect x="82" y="36" width="936" height="778" rx="2" ry="2" fill="white"/>
+</svg>

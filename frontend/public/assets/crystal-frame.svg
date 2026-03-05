@@ -1,0 +1,46 @@
+<svg width="100%" height="100%" viewBox="0 0 1100 850" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+  <title>Faceted Blue Crystal Frame (Horizontal)</title>
+  <defs>
+    <linearGradient id="grad-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#003D7A" />
+      <stop offset="100%" style="stop-color:#002A54" />
+    </linearGradient>
+    <linearGradient id="grad-mid-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0A74DA" />
+      <stop offset="100%" style="stop-color:#0056B3" />
+    </linearGradient>
+    <linearGradient id="grad-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4DAAFF" />
+      <stop offset="100%" style="stop-color:#0A74DA" />
+    </linearGradient>
+    <linearGradient id="grad-bevel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFFFFF" />
+      <stop offset="100%" style="stop-color:#DDE4ED" />
+    </linearGradient>
+  </defs>
+
+  <!-- Top Frame Bar -->
+  <polygon points="0,0 1100,0 1050,50 50,50" fill="url(#grad-mid-dark)" />
+  <polygon points="0,0 550,25 50,50" fill="url(#grad-light)" />
+
+  <!-- Bottom Frame Bar -->
+  <polygon points="50,800 1050,800 1100,850 0,850" fill="url(#grad-mid-dark)" />
+  <polygon points="50,800 550,825 0,850" fill="url(#grad-dark)" />
+  <polygon points="550,825 1050,800 1100,850" fill="url(#grad-light)" />
+  
+  <!-- Left Frame Bar -->
+  <polygon points="0,0 50,50 50,800 0,850" fill="url(#grad-mid-dark)" />
+  <polygon points="0,0 25,425 0,850" fill="url(#grad-dark)" />
+  
+  <!-- Right Frame Bar -->
+  <polygon points="1050,50 1100,0 1100,850 1050,800" fill="url(#grad-mid-dark)" />
+  <polygon points="1075,425 1100,0 1100,850" fill="url(#grad-light)" />
+
+  <!-- Inner Bevel (to separate frame from content) -->
+  <polygon points="50,50 1050,50 1040,60 60,60" fill="url(#grad-bevel)" />
+  <polygon points="50,50 60,60 60,790 50,800" fill="url(#grad-bevel)" />
+  <polygon points="1050,50 1040,60 1040,790 1050,800" fill="url(#grad-bevel)" />
+  <polygon points="60,790 1040,790 1050,800 50,800" fill="url(#grad-bevel)" />
+
+  <!-- Transparent center is the rectangle from (55,55) to (1045,795) -->
+</svg>
